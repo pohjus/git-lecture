@@ -1,21 +1,14 @@
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <title>Frontend</title>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+    <script type="module" crossorigin src="/assets/index-BAYGV6Z4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DykytF2W.css">
   </head>
   <body>
-    <h1>Frontend</h1>
-
-    <button>click</button>    
-    <script>
-      async function load() {
-        let hr = await fetch("/api/customers")
-        let data = await hr.json()
-        
-        let h1 = document.querySelector("h1")
-        h1.innerText = data[Math.floor(Math.random() * 2)].name
-      }
-      let b = document.querySelector("button")
-      b.addEventListener("click", load)
-    </script> 
+    <div id="root"></div>
   </body>
 </html>
