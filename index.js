@@ -13,7 +13,7 @@ app.get("/api/customers", (req, res) => {
   ]);
 })
 
-const port = 3000
+const port = Number(process.env.PORT ?? 3000)
 app.listen(port, () => {
-  console.log("backend is running")
+  console.log("backend is running: " + port)
 })
