@@ -8,7 +8,7 @@
     <button>click</button>    
     <script>
       async function load() {
-        let hr = await fetch("http://localhost:3000/api/customers")
+        let hr = await fetch("/api/customers")
         let data = await hr.json()
         
         let h1 = document.querySelector("h1")
