@@ -2,6 +2,10 @@ const express = require("express")
 
 const app = express()
 
+// http://localhost/index.html
+
+app.use(express.static("frontend-build"))
+
 // http://localhost/api/customers
 //
 // <=== customers
